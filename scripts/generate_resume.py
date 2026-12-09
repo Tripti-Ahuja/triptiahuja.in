@@ -59,7 +59,7 @@ EXPERIENCES = [
     {
         "company": "Accenture Solutions Pvt Ltd",
         "location": "India",
-        "title": "Business Analyst",
+        "title": "Process Analyst",
         "duration": "Jan 2017 – Dec 2019",
         "tech": "Excel, VBA, SQL, SharePoint",
         "bullets": [
