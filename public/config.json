@@ -55,7 +55,7 @@
       "logoColor": "bg-white",
       "position": "Senior Analyst",
       "duration": "Dec '19 - Oct '22",
-      "description": "Developed analytics dashboards and reporting solutions for workforce management insights. Built data pipelines and automated reporting workflows.",
+      "description": "Drove global finance operations across AP and T&E, leading process transitions into shared services. Rolled out finance systems (D365, Oracle, NetSuite, ZIP) and RPA automation to cut costs and improve compliance. Expanded into reporting, building finance dashboards in Power BI and Tableau.",
       "tech": ["SQL", "Tableau", "Azure Data Factory", "Azure Blob Storage", "Analytics"],
       "tags": ["Noida", "HR Tech"]
     },
@@ -66,7 +66,7 @@
       "logoColor": "bg-white",
       "position": "Data Analyst",
       "duration": "Jan '17 - Dec '19",
-      "description": "Delivered data-driven insights for enterprise clients across industries. Built dashboards and automated reporting solutions to support strategic decision-making.",
+      "description": "Managed Accounts Payable and Travel & Expense operations for global enterprise clients, covering invoice processing, payments, and vendor management. Enforced T&E policy controls and employee reimbursement compliance.",
       "tech": ["SQL", "Tableau", "Power BI"],
       "tags": ["Noida", "Consulting", "BigTech"]
     }
