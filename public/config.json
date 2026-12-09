@@ -56,7 +56,7 @@
       "position": "Senior Analyst",
       "duration": "Dec '19 - Oct '22",
       "description": "Drove global finance operations across AP and T&E, leading process transitions into shared services. Rolled out finance systems (D365, Oracle, NetSuite, ZIP) and RPA automation to cut costs and improve compliance. Expanded into reporting, building finance dashboards in Power BI and Tableau.",
-      "tech": ["SQL", "Tableau", "Azure Data Factory", "Azure Blob Storage", "Analytics"],
+      "tech": ["D365", "Oracle", "NetSuite", "RPA", "Power BI", "Tableau"],
       "tags": ["Noida", "HR Tech"]
     },
     {
@@ -67,7 +67,7 @@
       "position": "Data Analyst",
       "duration": "Jan '17 - Dec '19",
       "description": "Managed Accounts Payable and Travel & Expense operations for global enterprise clients, covering invoice processing, payments, and vendor management. Enforced T&E policy controls and employee reimbursement compliance.",
-      "tech": ["SQL", "Tableau", "Power BI"],
+      "tech": ["Accounts Payable", "Travel & Expense", "Invoice Processing", "Vendor Management", "Compliance"],
       "tags": ["Noida", "Consulting", "BigTech"]
     }
   ],

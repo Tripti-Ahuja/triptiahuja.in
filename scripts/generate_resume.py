@@ -48,12 +48,12 @@ EXPERIENCES = [
         "location": "India",
         "title": "Senior Analyst",
         "duration": "Dec 2019 – Oct 2022",
-        "tech": "Tableau, Power BI, SQL (Azure SQL), Python, Azure Data Factory",
+        "tech": "Microsoft D365, Oracle, NetSuite, ZIP, RPA, Power BI, Tableau",
         "bullets": [
-            "Developed 20+ Tableau and Power BI dashboards tracking finance, operations, and workforce analytics KPIs, supporting data-driven decisions for senior leadership.",
-            "Optimized complex SQL queries and stored procedures in Azure SQL, reducing report generation time by 40% and improving data pipeline efficiency.",
-            "Implemented comprehensive data validation and reconciliation processes across multiple source systems, ensuring 99.9% data accuracy in enterprise reporting.",
-            "Served as subject matter expert (SME) for BI reporting, providing technical guidance, conducting user training sessions, and managing enhancement requests.",
+            "Drove global finance operations across Accounts Payable and Travel & Expense, leading process transitions into shared services.",
+            "Rolled out finance systems (Microsoft D365, Oracle, NetSuite, ZIP) and RPA automation, cutting costs and improving compliance.",
+            "Expanded into reporting, building Tableau and Power BI dashboards that track finance and operations KPIs for senior leadership.",
+            "Implemented data validation and reconciliation processes across multiple source systems, ensuring 99.9% data accuracy in enterprise reporting.",
         ],
     },
     {
@@ -61,12 +61,11 @@ EXPERIENCES = [
         "location": "India",
         "title": "Business Analyst",
         "duration": "Jan 2017 – Dec 2019",
-        "tech": "Excel, VBA, SQL, Power BI, SharePoint",
+        "tech": "Excel, VBA, SQL, SharePoint",
         "bullets": [
-            "Gathered and documented detailed business requirements for analytics solutions, creating functional specifications and process flow diagrams for development teams.",
+            "Managed Accounts Payable and Travel & Expense operations for global enterprise clients, covering invoice processing, payments, and vendor management.",
+            "Enforced T&amp;E policy controls and employee reimbursement compliance.",
             "Built automated MIS reporting systems (Excel, VBA, SQL), reducing manual reporting effort by 60%.",
-            "Facilitated stakeholder workshops and requirement elicitation sessions, ensuring alignment between business needs and technical solutions.",
-            "Prepared executive dashboards and presentations for C-level stakeholders, translating complex data insights into actionable business recommendations.",
         ],
     },
 ]
